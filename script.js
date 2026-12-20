@@ -48,16 +48,16 @@ const projects = {
     note: "Portfolio business intelligence project. Metrics and visuals are presented for demonstration purposes."
   }  ,
   adhcri: {
-    label: "05 / BUSINESS ANALYSIS CAPSTONE",
+    label: "05 / HEALTHCARE BUSINESS ANALYSIS",
     title: "ASEAN Digital Health & Climate Resilience Initiative",
     summary: "A complete business case, analysis portfolio and delivery plan for a regional public-health reporting capability across ASEAN.",
     domain: "Digital health / public health",
     tools: "Business analysis · Financial appraisal · Jira",
-    output: "Capstone report · Nov 2026",
+    output: "Business analysis report · Nov 2026",
     challenge: "Only 62% of priority surveillance reports arrived on time in the case baseline, with duplicate reconciliation, manual re-keying, intermittent connectivity and power loss darkening the surveillance picture during climate events.",
     approach: ["Stakeholder, power-interest and RACI analysis.", "SWOT, PESTLE, McKinsey 7S, fishbone and Five Whys diagnosis.", "Country readiness, AS-IS/TO-BE process and gap register.", "Four-options appraisal favouring a federated model, requirements and traceability.", "Five-year financial case (£6.2m Year 0), risk/privacy/cybersecurity, roadmap, KPIs and a 9-epic, 34-story Jira backlog."],
     insight: "Recommendation: fund a three-month discovery phase and a strictly gated two-country pilot; do not approve ASEAN-wide deployment yet, and do not treat the model as proof the programme pays for itself. It shows disciplined, evidence-led decision-making under uncertainty.",
-    note: "Academic capstone, fictional training case. All programme figures are simulated case data, not verified ASEAN statistics. No patient-identifiable data."
+    note: "Portfolio business-analysis project based on a simulated regional programme case; figures are case estimates, not verified ASEAN statistics. No patient-identifiable data."
   },
   apex: {
     label: "06 / HEALTHCARE BUSINESS CASE",
@@ -69,7 +69,7 @@ const projects = {
     challenge: "Manual checks without barcode confirmation, invisible floor inventory, paper controlled-substance tracking, revenue leakage, expired-drug waste and data silos were costing an estimated $12m a year.",
     approach: ["Mapped five clinical and five business pain points to root causes.", "Designed an enterprise closed-loop platform on the EHR with automated dispensing cabinets.", "Modelled $11.5m investment, 18-month payback, 287% five-year ROI, $26.2m NPV and 3.9:1 benefit-cost ratio.", "Planned hybrid Agile-Waterfall delivery, stakeholder engagement and a 36-month, six-phase rollout with pilot first."],
     insight: "The case connects patient safety to financial return and to the people side of change: clinical co-design, nurse super-users, smart alerts and funded training. Recommendation: approve the investment with CMO/CNO as joint sponsors and pilot, learn, then scale.",
-    note: "Business-case project presentation. Figures are project estimates for the case organisation, not a live client deployment. No patient-identifiable data."
+    note: "Portfolio business-case project; figures are project estimates for the case organisation. No patient-identifiable data."
   }
 
 };
